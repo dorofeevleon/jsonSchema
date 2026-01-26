@@ -1,0 +1,16 @@
+[
+	{
+		"modid": "eraserbomb",
+		"name": "EraserBomb",
+		"description": "This mod adds some Eraser Bombs. It erases everything.",
+		"version": "${version}",
+		"mcversion": "${mcversion}",
+		"url": "Nothing",
+		"updateUrl": "Nothing",
+		"authorList": ["ryoryo"],
+		"credits": "sayo, and many minecraft modders!",
+		"logoFile": "assets/eraserbomb/textures/mod_logo.png",
+		"screenshots": ["assets/eraserbomb/textures/1-4.png", "assets/eraserbomb/textures/5.png", "assets/eraserbomb/textures/6.png"],
+		"dependencies": ["mod_MinecraftForge", "polishedlib"]
+	}
+]
